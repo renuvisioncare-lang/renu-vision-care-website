@@ -1,0 +1,56 @@
+[
+  {
+    "id": "frame01",
+    "name": "Classic acetate frame",
+    "brand": "Frame collection",
+    "category": "Frames",
+    "price": 3499,
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=85",
+    "description": "Demo listing. Confirm actual model, colour, size and availability."
+  },
+  {
+    "id": "frame02",
+    "name": "Modern optical frame",
+    "brand": "Frame collection",
+    "category": "Frames",
+    "price": 4299,
+    "image": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=900&q=85",
+    "description": "Demo listing. Confirm actual model, colour, size and availability."
+  },
+  {
+    "id": "zeiss",
+    "name": "ZEISS prescription lenses",
+    "brand": "ZEISS",
+    "category": "Lenses",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=900&q=85",
+    "description": "Prescription-specific quotation required."
+  },
+  {
+    "id": "hoya",
+    "name": "HOYA prescription lenses",
+    "brand": "HOYA",
+    "category": "Lenses",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=900&q=85",
+    "description": "Prescription-specific quotation required."
+  },
+  {
+    "id": "essilor",
+    "name": "Essilor prescription lenses",
+    "brand": "Essilor",
+    "category": "Lenses",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=900&q=85",
+    "description": "Prescription-specific quotation required."
+  },
+  {
+    "id": "shamir",
+    "name": "Shamir prescription lenses",
+    "brand": "Shamir",
+    "category": "Lenses",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=900&q=85",
+    "description": "Prescription-specific quotation required."
+  }
+]
